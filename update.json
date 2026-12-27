@@ -1,6 +1,6 @@
 {
   "latest_version": "9",
-  "version_code": 11,
+  "version_code": 9,
   "apk_url": "https://github.com/oluwafayo2401-max/torchblind-releases/releases/download/V9/torchblind-v9.apk",
   "sha256": "ce0e988473aebf4faa7d8851bbe18c244c356a8c03fd6d4e03dc9b6d6c3504ab",
   "release_notes": ["Sky drop landing", "Play button fix"]
