@@ -1,6 +1,6 @@
 {
-  "latest_version": "12",
-  "version_code": 12,
-  "apk_url": "https://github.com/oluwafayo2401-max/torchblind-releases/releases/download/v12/torchblind-v12.apk",
-  "release_notes": ["Sliding door", "New sounds", "Detailed art"]
+  "latest_version": "22",
+  "version_code": 22,
+  "apk_url": "https://github.com/oluwafayo2401-max/torchblind-releases/releases/download/v22/torchblind-v22.apk",
+  "release_notes": ["New guards", "The Warden boss", "Explosions and blood"]
 }
